@@ -6,6 +6,8 @@ This repository is the official plugin for the hosted Sekai MCP server. It point
 
 Docs: https://mcp.sekai.ai/docs/directory · Landing page: https://sekai.ai/mcp
 
+Studio opens a playable preview beside the conversation. Draw on a frame, drop a reference image, or describe a change. The agent sends the new game version back to Studio.
+
 ## What you can ask for
 
 - "Upload this game to my Sekai drafts. Don't publish it yet."

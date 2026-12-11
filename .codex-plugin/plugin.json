@@ -1,8 +1,10 @@
 {
   "name": "sekai",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Build a playable game with your coding agent and publish it on Sekai in one step: search Sekai's asset library, upload your HTML game as a draft, and publish it to sekai.ai.",
-  "author": { "name": "Sekai" },
+  "author": {
+    "name": "Sekai"
+  },
   "homepage": "https://mcp.sekai.ai",
   "license": "MIT",
   "interface": {
@@ -10,13 +12,22 @@
     "shortDescription": "Build and publish AI games",
     "developerName": "Sekai",
     "category": "Developer Tools",
-    "capabilities": ["Read", "Write"],
-    "defaultPrompt": ["Package my HTML game for Sekai and upload it as a private draft"],
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Package my HTML game for Sekai and upload it as a private draft",
+      "Open Sekai Studio"
+    ],
     "websiteURL": "https://sekai.ai",
     "supportURL": "https://sekai.ai/support",
     "privacyPolicyURL": "https://sekai.ai/privacy",
     "termsOfServiceURL": "https://sekai.ai/terms",
     "logo": "./assets/logo.png",
-    "composerIcon": "./assets/logo.png"
-  }
+    "composerIcon": "./assets/logo.png",
+    "longDescription": "Build a playable HTML game, search Sekai assets, or open a game in Studio and draw on its preview to request a change. Play the resulting version, upload a private draft, and publish to Sekai when you choose."
+  },
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
 }
